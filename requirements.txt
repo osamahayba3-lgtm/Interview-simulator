@@ -1,0 +1,28 @@
+# Phase 1 — Data Layer
+chromadb
+pandas
+sentence-transformers
+redis
+pyarrow
+torch
+transformers
+# Phase 2 — Orchestration
+langgraph
+langchain-core
+langchain-groq
+# Phase 3 — Voice I/O
+fastapi
+uvicorn[standard]
+python-dotenv
+faster-whisper
+edge-tts
+numpy
+pymupdf
+python-docx
+# Phase 3 — Optional (paid APIs)
+# elevenlabs
+# deepgram-sdk
+
+langgraph-checkpoint-sqlite
+python-multipart
+torchaudio
