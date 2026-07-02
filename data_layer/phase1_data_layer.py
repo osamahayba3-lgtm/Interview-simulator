@@ -56,9 +56,10 @@ logging.basicConfig(
 log = logging.getLogger("phase1")
 
 # ── Constants ─────────────────────────────────────────────────────────────────
-DATA_DIR    = Path(__file__).parent / "data"
-CHROMA_DIR  = Path(__file__).parent / ".chroma"
-PARQUET_DIR = Path(__file__).parent / ".parquet"
+_THIS_FILE = Path(__file__).resolve()
+DATA_DIR    = _THIS_FILE.parent.parent / "data"
+CHROMA_DIR  = _THIS_FILE.parent.parent / ".chroma"
+PARQUET_DIR = _THIS_FILE.parent.parent / ".parquet"
 
 EMBEDDING_MODEL = "all-MiniLM-L6-v2"  # 384-dim, fast, good quality
 
